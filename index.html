@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>8 Puzzle Game</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="game">
+
+<h1>8 Puzzle Game</h1>
+
+<div class="stats">
+<div>⏱ Time: <span id="time">0</span>s</div>
+<div>👣 Moves: <span id="moves">0</span></div>
+</div>
+
+<div class="board" id="board"></div>
+
+<div class="buttons">
+<button onclick="shuffle()">Shuffle</button>
+<button onclick="autoSolve()">Auto Solve (A*)</button>
+</div>
+
+<p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
