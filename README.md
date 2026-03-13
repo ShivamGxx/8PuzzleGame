@@ -165,20 +165,3 @@ The following enhancements can be added in future versions:
 ## Conclusion
 
 The 8-Puzzle solver demonstrates how A**rtificial Intelligence techniques such as heuristic search can efficiently solve complex problems.** By combining A\* search with an intuitive web interface, the project provides both an interactive puzzle game and an educational tool for understanding AI algorithms.
-
-
-<table>
-<tr>
-<td align="center">
-<img src="Shuffle1.png" width="100">
-</td>
-
-<td align="center" style="font-size:28px; padding:0 20px;">
-→
-</td>
-
-<td align="center">
-<img src="Shuffle2.png" width="100">
-</td>
-</tr>
-</table>
